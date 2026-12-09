@@ -5,7 +5,7 @@ python-multipart
 aiofiles
 pandas
 openpyxl
-docxtpl
+docform
 python-docx
 python-pptx
 Jinja2

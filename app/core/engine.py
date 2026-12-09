@@ -6,7 +6,7 @@ from typing import Any, Dict, List, Optional
 
 import anyio
 from docx.shared import Cm
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from jinja2 import BaseLoader, Environment
 from PIL import Image
 from pptx import Presentation
